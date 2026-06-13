@@ -1,0 +1,131 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* 🌿 STRONG BUT PREMIUM GREEN BACKGROUND */
+body {
+  background: linear-gradient(135deg, #22c55e, #86efac);
+  color: #0f172a;
+  min-height: 100vh;
+}
+
+/* 🧭 NAVBAR (DARK FOR CONTRAST) */
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 25px;
+  background: #0f172a;
+  color: white;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+}
+
+/* LOGO */
+nav h1 {
+  font-size: 24px;
+  font-weight: 700;
+  color: #86efac;
+  margin: 0;
+}
+
+/* TAGLINE */
+nav p {
+  font-size: 11px;
+  color: #94a3b8;
+  margin: 2px 0 0 0;
+}
+
+/* LINKS */
+nav a {
+  color: #ffffff;
+  text-decoration: none;
+  margin-left: 15px;
+  font-weight: 500;
+  transition: 0.2s;
+}
+
+nav a:hover {
+  color: #86efac;
+}
+
+/* 🏷️ TITLE */
+h2 {
+  text-align: center;
+  margin: 20px 0;
+  font-size: 20px;
+  color: #0f172a;
+}
+
+/* 📦 PRODUCT GRID */
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  padding: 20px;
+}
+
+/* 🧾 PRODUCT CARD (CLEAN GLASS WHITE) */
+.product-card {
+  background: rgba(255, 255, 255, 0.92);
+  border-radius: 14px;
+  padding: 15px;
+  text-align: center;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+  transition: 0.25s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 22px rgba(0,0,0,0.18);
+}
+
+/* 🛒 CART ITEM */
+.cart-item {
+  background: rgba(255, 255, 255, 0.92);
+  margin: 10px auto;
+  width: 80%;
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* 🟢 ELEGANT BUTTON */
+button {
+  margin-top: 10px;
+  padding: 8px 12px;
+  border: none;
+  border-radius: 8px;
+  background: #059669;
+  color: white;
+  cursor: pointer;
+  font-weight: 500;
+  transition: 0.25s ease;
+}
+
+button:hover {
+  background: #047857;
+  transform: scale(1.05);
+}
+
+/* ✨ ANIMATION */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.product-card,
+.cart-item {
+  animation: fadeIn 0.3s ease;
+}
